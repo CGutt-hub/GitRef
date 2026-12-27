@@ -119,3 +119,23 @@ Run `gitref --help` for full usage. Key commands:
 | `gitref export` | Export library as RIS |
 
 Use `-l <path>` to specify a custom library location (default: `~/GitRef`).
+
+## Design
+
+![GitRef icon](icon.svg)
+
+Matte-black Gothic design system (shared across Cagatay's tools, 2026-12-27):
+pointed-arch motif, serif display type (Georgia fallback), small radii (2–6 px).
+
+| Token | Value | Role |
+|---|---|---|
+| `--bg` | `#0a0a0c` | page background |
+| `--surface` | `#16161a` | cards / panels |
+| `--border` | `#2b2b31` | hairlines |
+| `--text` | `#e9e3d3` | primary text (warm parchment) |
+| `--muted` | `#a39c8c` | secondary text |
+| `--gold` | `#c9a227` | primary accent |
+| `--copper` | `#b87333` | secondary accent / hover |
+| `--silver` | `#c7c9d1` | tertiary accent |
+
+The browser-extension popup (`extension/popup.html`) uses these tokens; no behaviour changed.
